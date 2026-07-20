@@ -25,7 +25,7 @@ I spent years running micromobility field operations — fleets of scooters and 
 
 ## 📫 Elsewhere
 
-- Portfolio → [steveneedham.github.io](https://steveneedham.github.io)
+- Portfolio → [steveneedham.github.io](https://steveneedham.github.io/portfolio)
 - Everything else → [linktr.ee/steveneedham](https://linktr.ee/steveneedham)
 
 ---
